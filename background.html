@@ -466,3 +466,642 @@
             justify-content: center;
             padding: 40px 0;
         }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid rgba(255, 0, 0, 0.2);
+            border-top: 5px solid var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 15px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Error State */
+        .error-message {
+            display: none;
+            background-color: rgba(255, 0, 0, 0.1);
+            border-left: 4px solid var(--primary);
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            color: white;
+        }
+
+        .error-message i {
+            color: var(--primary);
+            margin-right: 10px;
+        }
+
+        /* Features Section */
+        .features-section {
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+            color: white;
+        }
+
+        .section-header p {
+            font-size: 1.2rem;
+            color: var(--light-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            transition: var(--transition);
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, rgba(255, 0, 0, 0.2), rgba(255, 107, 107, 0.2));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .feature-icon i {
+            font-size: 35px;
+            color: var(--primary);
+        }
+
+        .feature-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .feature-card p {
+            color: var(--light-gray);
+        }
+
+        /* Footer */
+        footer {
+            background-color: rgba(15, 15, 15, 0.9);
+            color: white;
+            padding: 50px 0 20px;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .footer-column h4 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: var(--light-gray);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--light-gray);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background-color: rgba(15, 15, 15, 0.95);
+                flex-direction: column;
+                padding: 20px;
+                gap: 15px;
+                z-index: 100;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+
+            .download-card {
+                padding: 30px 20px;
+            }
+
+            .url-input {
+                flex-direction: column;
+            }
+
+            .preview-content {
+                flex-direction: column;
+            }
+
+            .thumbnail {
+                flex: 0 0 auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+
+            .quality-options {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Background Shapes -->
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fab fa-youtube"></i>
+                    <h1>YT Downloader</h1>
+                </div>
+                <div class="nav-links">
+                    <a href="#home">Home</a>
+                    <a href="#download">Download</a>
+                    <a href="#features">Features</a>
+                    <a href="#about">About</a>
+                </div>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Download YouTube Videos Easily</h2>
+                <p>Fast, free, and secure YouTube video downloads in multiple formats and qualities.</p>
+                <div class="developer-name">
+                    <i class="fas fa-code"></i> Created by Your Name
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="download-section" id="download">
+        <div class="container">
+            <div class="download-card">
+                <h2 style="text-align: center; margin-bottom: 30px; font-size: 1.8rem; color: white;">Download YouTube Video</h2>
+                <div class="download-form">
+                    <div class="input-group">
+                        <label for="video-url">YouTube Video URL</label>
+                        <div class="url-input">
+                            <input type="text" id="video-url" placeholder="Paste YouTube video URL here...">
+                            <button id="fetch-info">
+                                <i class="fas fa-search"></i> Fetch Info
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Select Quality</label>
+                        <div class="quality-options" id="quality-options">
+                            <!-- Quality options will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <button class="download-btn" id="download-btn" disabled>
+                        <i class="fas fa-download"></i> Download Video
+                    </button>
+                </div>
+
+                <div class="loading" id="loading">
+                    <div class="spinner"></div>
+                    <p>Fetching video information...</p>
+                </div>
+
+                <div class="error-message" id="error-message">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <span id="error-text">An error occurred while processing your request.</span>
+                </div>
+
+                <div class="video-preview" id="video-preview">
+                    <div class="preview-header">
+                        <h3>Video Preview</h3>
+                    </div>
+                    <div class="preview-content">
+                        <div class="thumbnail">
+                            <img id="thumbnail-img" src="" alt="Video Thumbnail">
+                        </div>
+                        <div class="video-info">
+                            <h4 class="video-title" id="video-title">Video Title</h4>
+                            <div class="video-meta">
+                                <span id="video-duration">Duration: 0:00</span>
+                                <span id="video-views">Views: 0</span>
+                            </div>
+                            <p class="video-description" id="video-description">Video description will appear here.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Our Downloader</h2>
+                <p>Fast, reliable, and user-friendly YouTube video downloading experience</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Fast Downloads</h3>
+                    <p>Download YouTube videos quickly with our optimized API and servers.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Safe & Secure</h3>
+                    <p>No malware, no ads, and complete privacy protection for all users.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3>Multiple Formats</h3>
+                    <p>Download videos in MP4, WebM, and other popular formats.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Friendly</h3>
+                    <p>Works perfectly on all devices - desktop, tablet, and mobile.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cloud-download-alt"></i>
+                    </div>
+                    <h3>High Quality</h3>
+                    <p>Download videos in various resolutions from 144p to 4K.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h3>Free to Use</h3>
+                    <p>Completely free YouTube video downloader with no hidden costs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>YT Downloader</h4>
+                    <p>Fast and reliable YouTube video downloader. Download your favorite videos in high quality.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#download">Download</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Report Issue</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 YT Downloader. All rights reserved. This tool is for personal use only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+
+        // DOM elements
+        const videoUrlInput = document.getElementById('video-url');
+        const fetchInfoBtn = document.getElementById('fetch-info');
+        const downloadBtn = document.getElementById('download-btn');
+        const qualityOptions = document.getElementById('quality-options');
+        const loadingElement = document.getElementById('loading');
+        const errorMessage = document.getElementById('error-message');
+        const errorText = document.getElementById('error-text');
+        const videoPreview = document.getElementById('video-preview');
+        const thumbnailImg = document.getElementById('thumbnail-img');
+        const videoTitle = document.getElementById('video-title');
+        const videoDuration = document.getElementById('video-duration');
+        const videoViews = document.getElementById('video-views');
+        const videoDescription = document.getElementById('video-description');
+
+        // Sample video data for demonstration
+        const sampleVideoData = {
+            title: "Sample YouTube Video",
+            duration: "10:30",
+            views: "1,234,567",
+            description: "This is a sample video description. In a real application, this would be fetched from the YouTube API.",
+            thumbnail: "https://via.placeholder.com/300x200/ff0000/ffffff?text=Video+Thumbnail",
+            qualities: [
+                { quality: "720p", format: "MP4", size: "45 MB" },
+                { quality: "480p", format: "MP4", size: "25 MB" },
+                { quality: "360p", format: "MP4", size: "15 MB" },
+                { quality: "240p", format: "MP4", size: "8 MB" },
+                { quality: "144p", format: "MP4", size: "5 MB" }
+            ]
+        };
+
+        // Function to validate YouTube URL
+        function isValidYouTubeUrl(url) {
+            const regex = /^(https?:\/\/)?(www\.)?(youtube\.com\/watch\?v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/;
+            return regex.test(url);
+        }
+
+        // Function to display quality options
+        function displayQualityOptions(qualities) {
+            qualityOptions.innerHTML = '';
+            
+            qualities.forEach((quality, index) => {
+                const option = document.createElement('div');
+                option.className = 'quality-option';
+                if (index === 0) {
+                    option.classList.add('selected');
+                }
+                option.innerHTML = `
+                    <div>${quality.quality}</div>
+                    <div style="font-size: 0.8rem; color: rgba(255, 255, 255, 0.7);">${quality.format} • ${quality.size}</div>
+                `;
+                option.addEventListener('click', function() {
+                    document.querySelectorAll('.quality-option').forEach(opt => {
+                        opt.classList.remove('selected');
+                    });
+                    this.classList.add('selected');
+                });
+                qualityOptions.appendChild(option);
+            });
+        }
+
+        // Function to show error message
+        function showError(message) {
+            errorText.textContent = message;
+            errorMessage.style.display = 'block';
+            setTimeout(() => {
+                errorMessage.style.display = 'none';
+            }, 5000);
+        }
+
+        // Function to fetch video information
+        function fetchVideoInfo() {
+            const url = videoUrlInput.value.trim();
+            
+            if (!url) {
+                showError('Please enter a YouTube video URL');
+                return;
+            }
+            
+            if (!isValidYouTubeUrl(url)) {
+                showError('Please enter a valid YouTube video URL');
+                return;
+            }
+            
+            // Show loading state
+            loadingElement.style.display = 'flex';
+            videoPreview.style.display = 'none';
+            downloadBtn.disabled = true;
+            
+            // In a real application, we would call the API here
+            // For demonstration, we'll use a timeout to simulate API call
+            setTimeout(() => {
+                // Hide loading state
+                loadingElement.style.display = 'none';
+                
+                // Display video preview
+                thumbnailImg.src = sampleVideoData.thumbnail;
+                videoTitle.textContent = sampleVideoData.title;
+                videoDuration.textContent = `Duration: ${sampleVideoData.duration}`;
+                videoViews.textContent = `Views: ${sampleVideoData.views}`;
+                videoDescription.textContent = sampleVideoData.description;
+                videoPreview.style.display = 'block';
+                
+                // Display quality options
+                displayQualityOptions(sampleVideoData.qualities);
+                
+                // Enable download button
+                downloadBtn.disabled = false;
+            }, 1500);
+        }
+
+        // Function to download video
+        function downloadVideo() {
+            const url = videoUrlInput.value.trim();
+            
+            if (!url) {
+                showError('Please enter a YouTube video URL');
+                return;
+            }
+            
+            if (!isValidYouTubeUrl(url)) {
+                showError('Please enter a valid YouTube video URL');
+                return;
+            }
+            
+            // Get selected quality
+            const selectedQuality = document.querySelector('.quality-option.selected');
+            if (!selectedQuality) {
+                showError('Please select a video quality');
+                return;
+            }
+            
+            // Extract video ID from URL
+            const videoId = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/)[1];
+            
+            // Construct API URL
+            const apiUrl = `https://casper-tech-apis.vercel.app/api/downloader/yt-dl?url=https://youtu.be/${videoId}`;
+            
+            // Show loading state
+            loadingElement.style.display = 'flex';
+            downloadBtn.disabled = true;
+            
+            // In a real application, we would call the API here
+            // For demonstration, we'll use a timeout to simulate API call
+            setTimeout(() => {
+                // Hide loading state
+                loadingElement.style.display = 'none';
+                downloadBtn.disabled = false;
+                
+                // Show success message
+                alert(`Download started for video in ${selectedQuality.querySelector('div').textContent} quality. In a real application, this would download the file.`);
+                
+                // In a real application, we would initiate the download here
+                // window.location.href = apiUrl;
+            }, 2000);
+        }
+
+        // Event listeners
+        fetchInfoBtn.addEventListener('click', fetchVideoInfo);
+        downloadBtn.addEventListener('click', downloadVideo);
+        
+        // Allow pressing Enter in the URL input
+        videoUrlInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                fetchVideoInfo();
+            }
+        });
+
+        // Initialize with sample data for demonstration
+        document.addEventListener('DOMContentLoaded', function() {
+            // Pre-populate with a sample URL for demonstration
+            videoUrlInput.value = 'https://www.youtube.com/watch?v=BhyZ4yz5M0I';
+            
+            // Display sample quality options
+            displayQualityOptions(sampleVideoData.qualities);
+            
+            // Create floating shapes dynamically
+            const shapesContainer = document.querySelector('.floating-shapes');
+            for (let i = 0; i < 8; i++) {
+                const shape = document.createElement('div');
+                shape.className = 'shape';
+                shape.style.width = `${Math.random() * 80 + 40}px`;
+                shape.style.height = shape.style.width;
+                shape.style.top = `${Math.random() * 100}%`;
+                shape.style.left = `${Math.random() * 100}%`;
+                shape.style.animationDuration = `${Math.random() * 20 + 10}s`;
+                shape.style.animationDelay = `${Math.random() * 5}s`;
+                shapesContainer.appendChild(shape);
+            }
+        });
+    </script>
+</body>
+    </html>
